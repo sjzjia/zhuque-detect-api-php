@@ -157,8 +157,8 @@ $client = new Client('sk-zq-xxxx', [
 ## 本地开发
 
 ```bash
-git clone https://github.com/sjzjia/aigc-detect-api-php.git
-cd aigc-detect-api-php
+git clone https://github.com/sjzjia/zhuque-detect-api-php.git
+cd zhuque-detect-api-php
 composer install
 composer test   # 单元测试，用注入的 transport 打桩，不访问真实接口
 ```
