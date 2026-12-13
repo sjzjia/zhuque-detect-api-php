@@ -1,0 +1,50 @@
+{
+    "name": "sbnew/aigc-detect",
+    "description": "AIGC 检测 API（文本 / 图片 AI 生成内容检测）的 PHP SDK：提交、幂等重试、自动轮询、结果解析与错误分类",
+    "type": "library",
+    "keywords": [
+        "aigc",
+        "ai-content-detection",
+        "ai-text-detection",
+        "ai-image-detection",
+        "朱雀",
+        "aigc-detection",
+        "api-client"
+    ],
+    "homepage": "https://sbnew.top",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "sbnew.top",
+            "homepage": "https://sbnew.top"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6 || ^10.5"
+    },
+    "suggest": {
+        "ext-mbstring": "按字符（而不是字节）截取分段原文时使用，examples 依赖"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sbnew\\AigcDetect\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sbnew\\AigcDetect\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "support": {
+        "docs": "https://sbnew.top/docs",
+        "issues": "https://github.com/sjzjia/aigc-detect-api-php/issues"
+    }
+}
